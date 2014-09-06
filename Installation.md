@@ -9,12 +9,18 @@ The dependencies are:
 
 The installation process can be carried out in two modes:
 
-* Installing with Batch file. **(So far, only Windows)**
+* Installing with Batch file.
 * Installing using command line.
 
 ## Installing with Batch file.
 
 All the work for you does batch file, the installation is very simple:
+
+> **Attention!**
+>
+> If you own a *nix system, must perform one additional item in terminal:
+> 
+> Browse to a directory where you unzipped the archive and write `bash rwk.sh`. Follow further instructions.
 
 * Download Raptorius Web Kit either from [here](https://github.com/mrmlnc/raptorius-web-kit/releases/latest) or by cloning this Github repo.
 * Unpack the downloaded archive.
