@@ -32,7 +32,7 @@ All the work for you does batch file, the installation is very simple:
 
 > **Warning!**
 > 
-> Keys to work Raptorius Web Kit [Console Utility] you can find here.
+> Keys to work Raptorius Web Kit [Console Utility] you can find [here](https://github.com/mrmlnc/raptorius-web-kit/wiki/Commands).
 
 ## Installing using command line.
 
@@ -46,4 +46,4 @@ If the choice fell on this item, you will need a little work:
 
 > **Warning!**
 > 
-> Keys to work Raptorius Web Kit [Console Utility] you can find here.
+> Commands to work Raptorius Web Kit you can find [here](https://github.com/mrmlnc/raptorius-web-kit/wiki/Commands).
