@@ -24,7 +24,7 @@ All the work for you does batch file, the installation is very simple:
 > **Warning!**
 > 
 > Keys to work Raptorius Web Kit [Console Utility] you can find here.
-> 
+
 ## Installing using command line.
 
 If the choice fell on this item, you will need a little work:
