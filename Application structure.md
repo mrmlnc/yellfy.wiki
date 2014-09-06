@@ -1,4 +1,4 @@
-## Structure
+# Structure
 
     app/
 	├── styles/
