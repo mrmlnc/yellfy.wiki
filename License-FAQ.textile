@@ -1,0 +1,14 @@
+Q: Can I use Raptorius Web Kit in my open-source project?
+A: Yes, you can!
+
+Q: Can I fork Raptorius Web Kit on Github for any needs whatsoever?
+A: Sure!
+
+Q: Can I redistribute my modification of Raptorius Web Kit?
+A: Yes, you can!
+
+Q: Can I sell Raptorius Web Kit or my modification of Raptorius Web Kit?
+A: No problem, you can do it!
+
+Q: Can I rename `Raptorius Web Kit` to `My little ponies` and distribute it as if it was my product?
+A: Yes, you can do it. However, we do not support such ideas.
