@@ -1,9 +1,18 @@
+# Dependencies
+
+The dependencies are:
+
+* [Node.js](http://nodejs.org)
+* [grunt.js](http://gruntjs.com)
+
+# Installation
+
 The installation process can be carried out in two modes:
 
-* Installation using batch file. **(So far, only Windows)**
+* Installing with Batch file. **(So far, only Windows)**
 * Installing using command line.
 
-## Installation using batch file.
+## Installing with Batch file.
 
 All the work for you does batch file, the installation is very simple:
 
