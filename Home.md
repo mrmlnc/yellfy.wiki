@@ -1,1 +1,7 @@
-Welcome to the raptorius-web-kit wiki!
+Welcome to the Raptorius Web Kit wiki!
+
+### Table of content
+
+* [Installation](https://github.com/mrmlnc/raptorius-web-kit/wiki/Installation)
+* [Commands](https://github.com/mrmlnc/raptorius-web-kit/wiki/Commands)
+* [Application structure](https://github.com/mrmlnc/raptorius-web-kit/wiki/Structure)
