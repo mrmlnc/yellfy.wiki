@@ -118,9 +118,9 @@ For the current csslint version, these rules are available:
 ## JSHint
 
     {
-      "asi"          : true,
-      "browser"  : true,
-      "eqeqeq"   : false,
+      "bitwise"   : true,
+      "camelcase" : true,
+      "curly"     : true,
       ...
     }
 
