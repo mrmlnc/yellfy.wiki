@@ -70,8 +70,8 @@ In the application folder there is a file `.csscomb.json`, containing the rules 
 
     {
       "adjoining-classes"          : false,
-      "box-sizing"                     : false,
-      "box-model"                     : false,
+      "box-sizing"                 : false,
+      "box-model"                  : false,
       ...
     }
 
