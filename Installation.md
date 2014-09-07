@@ -14,7 +14,7 @@ The installation process can be carried out in two modes:
 * [Installing using command line](https://github.com/mrmlnc/raptorius-web-kit/wiki/Installation#windows-installing-using-command-line).
 
 **Linux and OS X**
-* [Installing with Bash file](https://github.com/mrmlnc/raptorius-web-kit/wiki/Installation#windows-installing-with-bash-file).
+* [Installing with Bash file](https://github.com/mrmlnc/raptorius-web-kit/wiki/Installation#installing-with-bash-file).
 * [Installing using command line](https://github.com/mrmlnc/raptorius-web-kit/wiki/Installation#windows-installing-using-terminal).
 
 ## Windows
