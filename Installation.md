@@ -112,4 +112,43 @@ If the choice fell on this item, you will need a little work:
 ## OS X
 
 ### Installing with Bash file.
+
+All the work for you does batch file, the installation is very simple:
+
+* Download Raptorius Web Kit either from [here](https://github.com/mrmlnc/raptorius-web-kit/releases/latest) or by cloning this Github repo.
+* Unpack the downloaded archive.
+* Terminal: Browse to a directory where you unzipped the archive and write `bash rwk.sh`.
+
+![Raptorius Web Kit](https://cloud.githubusercontent.com/assets/7034281/4178131/ae4aaa20-367a-11e4-9b03-d5a19281dc2d.png)
+
+* If you have not installed Grunt-Cli, you will need administrator rights to install.
+
+![Raptorius Web Kit](https://cloud.githubusercontent.com/assets/7034281/4178133/ae5ead2c-367a-11e4-80df-0af8317ccc0a.png)
+
+* Just write `sudo bash rwk.sh` and agree to install.
+
+![Raptorius Web Kit](https://cloud.githubusercontent.com/assets/7034281/4178134/ae605d84-367a-11e4-920f-4ba0123d68f3.png)
+
+![Raptorius Web Kit](https://cloud.githubusercontent.com/assets/7034281/4178132/ae5e2000-367a-11e4-99fd-1f15984ae44d.png)
+
+* Excellent! All ready to go!
+
+![Raptorius Web Kit](https://cloud.githubusercontent.com/assets/7034281/4178135/ae6caee0-367a-11e4-9d39-ce030b497ca6.png)
+
+> **Warning!**
+> 
+> Commands to work Raptorius Web Kit you can find [here](https://github.com/mrmlnc/raptorius-web-kit/wiki/Commands).
+
 ### Installing using terminal.
+
+If the choice fell on this item, you will need a little work:
+
+* Download Raptorius Web Kit either from [here](https://github.com/mrmlnc/raptorius-web-kit/releases/latest) or by cloning this Github repo.
+* Unpack the downloaded archive.
+* If Grunt-Cli is not installed, you will need to do this: `sudo npm i -g grunt-cli`
+* Browse to a directory where you unzipped the archive and install all the dependencies of the project: `npm i`
+* Great! Get started!
+
+> **Warning!**
+> 
+> Commands to work Raptorius Web Kit you can find [here](https://github.com/mrmlnc/raptorius-web-kit/wiki/Commands).
