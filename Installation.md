@@ -15,7 +15,11 @@ The installation process can be carried out in two modes:
 
 **Linux**
 * [Installing with Bash file](https://github.com/mrmlnc/raptorius-web-kit/wiki/Installation#installing-with-bash-file).
-* [Installing using command line](https://github.com/mrmlnc/raptorius-web-kit/wiki/Installation#windows-installing-using-terminal).
+* [Installing using command line](https://github.com/mrmlnc/raptorius-web-kit/wiki/Installation#windows-installing-using-terminal-1).
+
+**Linux**
+* [Installing with Bash file](https://github.com/mrmlnc/raptorius-web-kit/wiki/Installation#installing-with-bash-file).
+* [Installing using command line](https://github.com/mrmlnc/raptorius-web-kit/wiki/Installation#windows-installing-using-terminal-1).
 
 ***
 
@@ -71,7 +75,7 @@ All the work for you does batch file, the installation is very simple:
 
 ![Raptorius Web Kit](https://cloud.githubusercontent.com/assets/7034281/4177924/2f8bdcc0-3668-11e4-8aaf-c1ba5ea0271b.png)
 
-* If you have not installed Grunt-Cli, you will need administrator rights to install it.
+* If you have not installed Grunt-Cli, you will need administrator rights to install.
 
 ![Raptorius Web Kit](https://cloud.githubusercontent.com/assets/7034281/4177928/2fc52336-3668-11e4-8311-40d028d77381.png)
 
@@ -102,3 +106,10 @@ If the choice fell on this item, you will need a little work:
 > **Warning!**
 > 
 > Commands to work Raptorius Web Kit you can find [here](https://github.com/mrmlnc/raptorius-web-kit/wiki/Commands).
+
+***
+
+## OS X
+
+### Installing with Bash file.
+### Installing using terminal.
