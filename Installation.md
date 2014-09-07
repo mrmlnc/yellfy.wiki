@@ -97,7 +97,7 @@ If the choice fell on this item, you will need a little work:
 * Unpack the downloaded archive.
 * If Grunt-Cli is not installed, you will need to do this: `sudo npm i -g grunt-cli`
 * Browse to a directory where you unzipped the archive and install all the dependencies of the project: `npm i`
-* Browse to a directory where you unzipped the archive and start the work!
+* Great! Get started!
 
 > **Warning!**
 > 
