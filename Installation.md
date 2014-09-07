@@ -10,8 +10,8 @@ The dependencies are:
 The installation process can be carried out in two modes:
 
 **Windows**
-* [Installing with Batch file](https://github.com/mrmlnc/raptorius-web-kit/wiki/Installation#windows-installing-with-batch-file).
-* [Installing using command line](https://github.com/mrmlnc/raptorius-web-kit/wiki/Installation#windows-installing-using-command-line).
+* [Installing with Batch file](https://github.com/mrmlnc/raptorius-web-kit/wiki/Installation#installing-with-batch-file).
+* [Installing using command line](https://github.com/mrmlnc/raptorius-web-kit/wiki/Installation#installing-using-command-line).
 
 **Linux**
 * [Installing with Bash file](https://github.com/mrmlnc/raptorius-web-kit/wiki/Installation#installing-with-bash-file).
