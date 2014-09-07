@@ -9,12 +9,18 @@ The dependencies are:
 
 The installation process can be carried out in two modes:
 
-* Windows: Installing with Batch file.
-* Windows: Installing using command line.
-* *nix: Installing with Batch file.
-* *nix: Installing using command line.
+**Windows**
+* [Installing with Batch file](https://github.com/mrmlnc/raptorius-web-kit/wiki/Installation#windows-installing-with-batch-file).
+* [Installing using command line](https://github.com/mrmlnc/raptorius-web-kit/wiki/Installation#windows-installing-using-command-line).
 
-## Windows: Installing with Batch file.
+**Linux and OS X**
+* Installing with Batch file.
+* Installing using command line.
+
+
+## Windows
+
+### Installing with Batch file.
 
 All the work for you does batch file, the installation is very simple:
 
@@ -36,7 +42,7 @@ All the work for you does batch file, the installation is very simple:
 > 
 > Keys to work Raptorius Web Kit [Console Utility] you can find [here](https://github.com/mrmlnc/raptorius-web-kit/wiki/Commands).
 
-## Windows: Installing using command line.
+### Windows: Installing using command line.
 
 If the choice fell on this item, you will need a little work:
 
@@ -49,3 +55,8 @@ If the choice fell on this item, you will need a little work:
 > **Warning!**
 > 
 > Commands to work Raptorius Web Kit you can find [here](https://github.com/mrmlnc/raptorius-web-kit/wiki/Commands).
+
+## Linux and OS X
+
+### Installing with Batch file.
+### Windows: Installing using command line.
