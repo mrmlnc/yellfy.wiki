@@ -115,6 +115,8 @@ For the current csslint version, these rules are available:
 * vendor-prefix
 * zero-units
 
+[Here](https://github.com/CSSLint/csslint/wiki/Rules) you can find a description of all rules.
+
 ## JSHint
 
     {
