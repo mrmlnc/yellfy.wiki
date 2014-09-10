@@ -1,4 +1,4 @@
-## Only for Windows users.
+## Only for Windows users
 
 In the Windows API, the maximum path length (MAX_PATH) is defined as 260 characters.
 
