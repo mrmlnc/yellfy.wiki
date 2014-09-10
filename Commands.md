@@ -10,7 +10,7 @@ Commands to work in the batch file and the command line you can find in this tab
 | -img             | grunt images      | Processing images           |
 | -html            | grunt html        | Processing service files    |
 | -i               | npm i             | Install dependencies        |
-| -rm              | ...               | Uninstall dependencies      |
+| -rm              | npm rm            | Uninstall dependencies      |
 | -c               | grunt clean:build | Cleaning build directory    |
 | -cmd             | ...               | Start CMD                   |
 | -p + validation  | grunt validation  | Validation HTML fiels       |
