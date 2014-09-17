@@ -14,7 +14,7 @@
 	│
 	├── images/
 	│   └── touch/
-	│	├── apple-touch-icon.png
+	│       ├── apple-touch-icon.png
 	│       ├── icon-196x196.png
 	│       └── ms-touch-icon-144x144.png
 	│
