@@ -128,6 +128,19 @@ For the current csslint version, these rules are available:
 
 In the applications folder there is a file `.jshintrc`, containing validation rules scripts project. Complete list of all configuration options JSHint can be found [here](http://www.jshint.com/docs/options/).
 
+## JSCS
+
+    {
+      "disallowEmptyBlocks": true,
+      "disallowKeywords": ["with"],
+      "disallowMixedSpacesAndTabs": true,
+      ...
+    }
+
+JSCS is a code style checker. You can configure jscs for your project in detail using over 60 validation rules, including presets from popular style guides like jQuery.
+
+[Here](https://github.com/jscs-dev/node-jscs) you can find a description of all rules.
+
 ## EditorConfig
 
     [*]
