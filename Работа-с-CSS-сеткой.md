@@ -10,14 +10,55 @@
   .make-grid-container();
 }
 ```
+Компилируется в:
+```css
+.area {
+  margin-right: auto;
+  margin-left: auto;
+}
+.area::after {
+  content: "";
+  display: table;
+  clear: both;
+}
+```
 
 ### Примесь `make-grid-container-width(...)`
 
 Примесь создания медиавыражений для задания максимальной ширины контейнера. По умолчанию в Yellfy эту примесь использует селектор `.area` в файле `_grid.less` с параметрами: `"sm", "md", "lg"`.
 
+На вход принимается перечень названия размеров контрольных точек. Важно отметить, что использование этой примеси допустимо только при наличии переменных для контрольных точек в файле `_variables.less`:
+
+```less
+// Контрольные точки
+@grid-breakpoint-{SIZE_NAME}: 768px;
+...
+
+// Ширина контейнера
+@grid-area-{SIZE_NAME}: 720px;
+```
+
 Пример использования:
 ```less
 .area {
   .make-grid-container-width("sm", "md", "lg");
+}
+```
+Компилируется в:
+```css
+@media (min-width: 768px) {
+  .area {
+    width: 720px;
+  }
+}
+@media (min-width: 992px) {
+  .area {
+    width: 960px;
+  }
+}
+@media (min-width: 1200px) {
+  .area {
+    width: 1140px;
+  }
 }
 ```
