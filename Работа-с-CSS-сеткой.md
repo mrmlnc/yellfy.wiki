@@ -62,3 +62,26 @@
   }
 }
 ```
+
+## Примесь `make-grid-column(...)`
+
+Эта примесь используется для создания основных стилей колонки.
+
+Параметры:
+  * **@gutter** - ширина внутреннего отступа колонки
+
+Пример использования:
+```less
+.col {
+  .make-grid-column(@grid-gutter);
+}
+```
+Компилируется в:
+```css
+.col {
+  position: relative;
+  min-height: 1px;
+  padding-left: 10px;
+  padding-right: 10px;
+}
+```
