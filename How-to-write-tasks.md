@@ -2,6 +2,10 @@
 
 The method `use` is used to notify users about missing dependencies.
 
+> **Attention!**
+>
+> The names of all the dependencies are converted to camel notation.
+
 ```js
 'use strict';
 
