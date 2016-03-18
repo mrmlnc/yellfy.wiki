@@ -1,5 +1,7 @@
 ## Simple task
 
+The method `use` is used to notify users about missing dependencies.
+
 ```js
 'use strict';
 
