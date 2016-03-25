@@ -30,7 +30,7 @@ $ npm i -D gulp-sass gulp-sass-glob
 
 Replace the current plugins tasks on new plugins and the path to the file:
 
-```
+```js
 function task() {
   return $.gulp.src('app/styles/scss/styles.scss') // <---- This
     .pipe($.sourcemaps.init())
