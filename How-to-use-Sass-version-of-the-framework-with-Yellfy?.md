@@ -2,7 +2,7 @@ You must follow a few simple steps in the file `gulp/tasks/styles.js` or create 
 
 ### Step 0
 
-Copy the Sass version Framework into your project from the repository [yellfy-styles](https://github.com/mrmlnc/yellfy-styles).
+Copy the Sass version of the CSS framework into your project from the repository [yellfy-styles](https://github.com/mrmlnc/yellfy-styles).
 
 ### Step 1
 
