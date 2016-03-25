@@ -2,7 +2,7 @@ You must follow a few simple steps in the file `gulp/tasks/styles.js` or create 
 
 ### Step 0
 
-Open the file `gulp/tasks/styles.js`.
+Copy the Sass version Framework into your project from the repository [yellfy-styles](https://github.com/mrmlnc/yellfy-styles).
 
 ### Step 1
 
@@ -32,10 +32,10 @@ Replace the current plugins tasks on new plugins:
 
 ```
 function task() {
-  return $.gulp.src('app/styles/less/styles.less')
+  return $.gulp.src('app/styles/scss/styles.scss')
     .pipe($.sourcemaps.init())
-    .pipe($.sassGlob())
-    .pipe($.sass())
+    .pipe($.sassGlob())          // <---- This
+    .pipe($.sass())              // <---- This
     .pipe($.postcss([
       $.autoprefixer({ browsers: autoprefixerConfig })
     ]))
