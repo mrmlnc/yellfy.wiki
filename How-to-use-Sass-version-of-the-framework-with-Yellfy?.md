@@ -28,14 +28,14 @@ $ npm i -D gulp-sass gulp-sass-glob
 
 ### Step 2
 
-Replace the current plugins tasks on new plugins:
+Replace the current plugins tasks on new plugins and the path to the file:
 
 ```
 function task() {
-  return $.gulp.src('app/styles/scss/styles.scss')
+  return $.gulp.src('app/styles/scss/styles.scss') // <---- This
     .pipe($.sourcemaps.init())
-    .pipe($.sassGlob())          // <---- This
-    .pipe($.sass())              // <---- This
+    .pipe($.sassGlob())                            // <---- This
+    .pipe($.sass())                                // <---- This
     .pipe($.postcss([
       $.autoprefixer({ browsers: autoprefixerConfig })
     ]))
